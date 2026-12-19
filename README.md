@@ -21,8 +21,8 @@ C# • Python • SQL • MySQL • Linux • Arduino • Git • GitHub • Ble
 * **[Fuel Cost Calculator](https://github.com/Eserakboga/fuel-cost-calculator)** -> A C# terminal application that calculates fuel purchase costs, remaining balances, and payment shortfalls.
 * **[School Portfolio](https://github.com/Eserakboga/school-portfolio)** -> A collection of my vocational school programming exercises organized by academic year and technical topic.
 * **[Bafra GİAD Website](https://bafragiad.org.tr/)** -> A collaborative web development project I contributed to alongside my teacher under the Bafra Dijital school initiative.
-* **[TÜBİTAK](https://github.com/Eserakboga/tubitak)** -> Repository for my TÜBİTAK project work.
-* **[TEKNOFEST](https://github.com/Eserakboga/teknofest)** -> Repository for my TEKNOFEST project work.
+* **[TÜBİTAK](https://github.com/Eserakboga/tubitak)** -> Repository for my TÜBİTAK projects work.
+* **[TEKNOFEST](https://github.com/Eserakboga/teknofest)** -> Repository for my TEKNOFEST projects work.
 
 ### Firebase Projects
 
